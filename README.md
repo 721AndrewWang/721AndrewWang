@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi，我是 Andrew Wang
 
-<!--
-**721AndrewWang/721AndrewWang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我在做一些和内容检索、浏览器插件、个人效率工具有关的小项目。
 
-Here are some ideas to get you started:
+最近完成的一个项目是 **聚沙搜索**：一个 Chrome / Edge 浏览器插件，把小红书、知乎、B站等中文内容平台放进同一个搜索入口。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 聚沙搜索
+
+一次输入关键词，在多个中文内容平台之间快速切换搜索入口。
+
+- 侧栏搜索面板
+- 右键选中文本搜索
+- 平台启用、隐藏、拖拽排序
+- 自定义平台与配置导入导出
+- 不抓取、不爬虫、不存储第三方平台内容
+
+项目仓库：<https://github.com/721AndrewWang/jusha-search>
+
+项目展示页：<https://721andrewwang.github.io/jusha-search/>
+
+公众号文章会记录完整开发过程、调试细节和一些产品取舍。
+
+聚沙成塔，搜索也是。
